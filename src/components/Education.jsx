@@ -13,7 +13,7 @@ const educationEntries = [
   {
     id: 2,
     degree: "Bachelor of Computer Applications (BCA)",
-    institution: "Presidency University, Bengaluru",
+    institution: "Manglore University",
     year: "2022 – 2025",
     description:
       "Undergraduate foundation in computer science covering full-stack web development, object-oriented programming, relational databases, and modern software engineering practices. Completed with strong academic performance and hands-on project work.",
