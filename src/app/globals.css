@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal-bg: #09090B;
+  --color-royal-card: #18181B;
+  --color-royal-card-hover: #222226;
+  --color-royal-gold: #D4AF37;
+  --color-royal-gold-light: #E5C365;
+  --color-royal-gold-dark: #997A1E;
+  --color-royal-text: #F8FAFC;
+  --color-royal-muted: #94A3B8;
+  --color-royal-border: rgba(212, 175, 55, 0.15);
+  --color-royal-border-subtle: rgba(255, 255, 255, 0.08);
+}
+
+:root {
+  --bg-primary: #09090B;
+  --card-bg: #18181B;
+  --gold: #D4AF37;
+  --text-primary: #F8FAFC;
+  --text-muted: #94A3B8;
+}
+
+html,
+body {
+  background-color: #09090B;
+  color: #F8FAFC;
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: var(--font-inter), Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #09090B;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3F3F46;
+}
